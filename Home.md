@@ -1,3 +1,5 @@
+<img src="http://clipart-library.com/img1/1149535.jpg" width="250" height="250">
+
 Welcome to the fishyapp wiki!
 
 * [Background and Overview](https://github.com/michaelyuen89/fishyapp/wiki/Background-and-Overview)
