@@ -2,3 +2,34 @@
 * Frontend Lead Developer: Elijah Nam
 * Flex Developer: Joe Xiao
 * Team Lead: Michael Yuen
+
+## Monday 4/20
+* Set up backend user auth: signup, login, logout, demo user - **Emily**
+* Set up models - **Emily**
+* Set up frontend user auth: signup, login, logout, demo user - **Elijah/Joe/Michael**
+* Set up splash page - **Elijah/Joe**
+* Create AWS/Google/Heroku accounts - **Michael**
+* Investigate Google API methods and test collection of data - **Michael**
+
+## Tuesday 4/21
+* Set up locations for backend - **Emily/Joe**
+* Set up seed data - **Emily**
+* Implement Google Maps API for fishing spots - **Elijah**
+* Setup AWS S3 - **Joe**
+* Netflix & Chill - **Michael**
+
+## Wednesday 4/22
+* Complete implementation of Google Maps API - **Elijah**
+* Set up User page for backend - **Emily**
+* Set up User page for frontend - **Joe**
+* First Push to Heroku for review - **Michael**
+
+## Thursday 4/23
+
+
+## Friday 4/24
+
+* Complete Production README.md - **Michael**
+* Finalize designs and CSS - All
+* Test and debug - All
+* Deploying to Heroku - **Michael**
