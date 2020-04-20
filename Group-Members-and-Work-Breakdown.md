@@ -7,7 +7,7 @@
 * Set up backend user auth: signup, login, logout, demo user - **Emily**
 * Set up models - **Emily**
 * Set up frontend user auth: signup, login, logout, demo user - **Elijah/Joe/Michael**
-* Set up splash page - **Elijah/Joe**
+* Set up and style splash page - **Elijah/Joe**
 * Create AWS/Google/Heroku accounts - **Michael**
 * Investigate Google API methods and test collection of data - **Michael**
 
@@ -25,11 +25,14 @@
 * First Push to Heroku for review - **Michael**
 
 ## Thursday 4/23
-
+* Create index for fish stats that users have caught - **Emily**
+* Implement FishWatch API for all known fish stats - **Joe**
+* Set up individual pages for fishes caught - **Elijah**
+* Netflix & Chill pt. 2 - **Michael**
 
 ## Friday 4/24
 
 * Complete Production README.md - **Michael**
 * Finalize designs and CSS - All
 * Test and debug - All
-* Deploying to Heroku - **Michael**
+* Deploy to Heroku - **Michael**
