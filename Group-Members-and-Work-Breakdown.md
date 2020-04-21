@@ -16,17 +16,17 @@
 * Set up seed data - **Emily**
 * Implement Google Maps API for fishing spots - **Elijah**
 * Setup AWS S3 - **Joe**
-* Netflix & Chill - **Michael**
+* Netflix & Chill (Style signup and login page) - **Michael**
 
 ## Wednesday 4/22
 * Complete implementation of Google Maps API - **Elijah**
 * Set up User page for backend - **Emily**
 * Set up User page for frontend - **Joe**
-* First Push to Heroku for review - **Michael**
+* First push to Heroku for review - **Michael**
 
 ## Thursday 4/23
 * Create index for fish stats that users have caught - **Emily**
-* Implement FishWatch API for all known fish stats - **Joe**
+* Implement FishWatch API for all known fish stats - **Michael/Joe**
 * Set up individual pages for fishes caught - **Elijah**
 * Netflix & Chill pt. 2 - **Michael**
 
