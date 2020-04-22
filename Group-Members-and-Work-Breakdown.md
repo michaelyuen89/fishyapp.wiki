@@ -22,6 +22,7 @@
 ## Wednesday 4/22
 * Complete implementation of Google Maps API - **Elijah/Michael**
 * Set up fish show page for backend - **Emily**
+* Set up fish index page for front end - **Joe**
 * Set up seed data for fishes - **Joe**
 * First push to Heroku for review - **Michael**
 
