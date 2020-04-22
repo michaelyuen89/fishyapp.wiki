@@ -13,15 +13,16 @@
 
 ## Tuesday 4/21
 * Set up locations for backend - **Emily/Joe**
-* Set up seed data - **Emily**
+* Set up fishes for backend - **Emily**
+* Set up seed data for locations - **Emily**
 * Implement Google Maps API for fishing spots - **Elijah**
 * Setup AWS S3 - **Joe**
 * Netflix & Chill (Style signup and login page) - **Michael**
 
 ## Wednesday 4/22
-* Complete implementation of Google Maps API - **Elijah**
-* Set up User page for backend - **Emily**
-* Set up User page for frontend - **Joe**
+* Complete implementation of Google Maps API - **Elijah/Michael**
+* Set up fish show page for backend - **Emily**
+* Set up seed data for fishes - **Joe**
 * First push to Heroku for review - **Michael**
 
 ## Thursday 4/23
