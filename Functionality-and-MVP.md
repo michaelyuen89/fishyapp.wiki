@@ -15,7 +15,7 @@
 * Users can has name of fish, pictures(using AWS), descriptions, etc about the fish.
 Updated with current laws dependent on the State, of minimum fish length required to keep and maximum amount to keep.
 ## 6. Users Album (1 day)
-* Users can upload/delete photos of fishes to their album.
+* Users can upload/delete photos of fishes from their album.
 * Users can view photos of fishes from albums.
 ## 7. Users Profile  (1 day)
 * Users profile with posts of fish they caught. - To be implemented in the future
