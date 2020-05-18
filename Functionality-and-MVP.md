@@ -12,7 +12,7 @@
 * Users can add fishes to locations.
 ## 5. Fishes (1 day) 
 * Index page for all fishes.
-* Users can has name of fish, pictures(using AWS), descriptions, etc about the fish.
+* Show page has name of fish, pictures(using AWS), descriptions, etc.
 Updated with current laws dependent on the State, of minimum fish length required to keep and maximum amount to keep.
 ## 6. Users Album (1 day)
 * Users can upload/delete photos of fishes from their album.
