@@ -1,5 +1,5 @@
 ## 1. Hosting on Heroku
-## 2. New account creation, login, and guest/demo login (1/2 day)
+## 2. New account creation, login, and guest/demo login (0.5 days)
 * Users can sign up, sign in, log out.
 * Users must be logged in to access certain site features.
 ## 3. Google Maps API (1.5 days)
