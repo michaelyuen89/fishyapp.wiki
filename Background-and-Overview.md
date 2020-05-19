@@ -1,1 +1,1 @@
-fishyapp is a web application that serves as a one-stop shop to help fishing amateurs and enthusiasts bring their best game. The application incorporates both crowdsourcing and online available data to provide helpful information to hobbyists, as well as serves as a social platform for fellow fishing fans to share tips and tricks with each other.
+A MERN stack web application geared toward fishing enthusiasts
