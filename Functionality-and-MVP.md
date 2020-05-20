@@ -6,23 +6,12 @@
 * Has pinned all local popular fishing spots.
 * List of all pinned fishing locations dependent on the zoom of map.
 * Users can add fishes to locations.
-* Has distance from current location to pinned. - To be implemented in the future
-* Shows time to get to location via mode of transportation. - To be implemented in the future
-* Locations have updates based on Users. - To be implemented in the future
 ## 4. Fishes (1 day) 
 * Index page for all fishes.
 * Show page has name of fish, pictures(using AWS), descriptions, etc.
 Updated with current laws dependent on the State, of minimum fish length required to keep and maximum amount to keep.
 ## 5. Users Album (1 day)
-* Users can upload/delete photos of fishes from their album.
-* Users can view photos of fishes from albums.
-## 6. Users Profile  (1 day)
-* Users profile with posts of fish they caught. - To be implemented in the future
-* Users post what fish was caught, with date and time stamps. - To be implemented in the future
-* Users can alert others nearby on types of fish being caught. - To be implemented in the future
-* Users tips and tricks for fishing. - To be implemented in the future
-## 7. Best time to fish (1 day)
-* Using google api on tides to suggest best time to arrive based on different fish traits. - To be implemented in the future
-* Previous fish caught from Users, date/time stamped. - To be implemented in the future
-## 8. Production README
+* Users can upload photos of fish that were caught, which are then displayed on both 1) the show page for the fish and 2) the user's personal photo album
+## 6. Production README
+
 
