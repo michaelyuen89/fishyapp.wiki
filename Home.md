@@ -1,4 +1,4 @@
-<img src="http://clipart-library.com/img1/1149535.jpg" width="250" height="250">
+<img width="289" alt="Screen Shot 2020-05-21 at 9 25 20 AM" src="https://user-images.githubusercontent.com/53235267/82563425-0ceb0900-9b45-11ea-9b60-ba6c8e673543.png">
 
 Welcome to the fishyapp wiki!
 
